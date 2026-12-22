@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title description">
+  <title id="title">Coffee store relational schema</title>
+  <desc id="description">PostgreSQL tables for users, categories, products, orders, order items, and payments.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #30251f; }
+    .background { fill: #fbf8f3; }
+    .heading { font-size: 30px; font-weight: 700; }
+    .subtitle { font-size: 15px; fill: #705d50; }
+    .table { fill: #fff; stroke: #755442; stroke-width: 2; }
+    .table-heading { fill: #eee2d5; }
+    .table-name { font-size: 18px; font-weight: 700; }
+    .field { font-size: 14px; }
+    .relation { fill: none; stroke: #8a674e; stroke-width: 2; }
+    .relation-label { font-size: 12px; fill: #705d50; }
+  </style>
+  <rect class="background" width="1400" height="850" />
+  <text class="heading" x="48" y="52">Coffee Store | PostgreSQL schema</text>
+  <text class="subtitle" x="48" y="80">Specialty coffee catalog, orders, and payments</text>
+
+  <path class="relation" d="M330 229 H410 V620 H360" />
+  <text class="relation-label" x="348" y="218">user_id</text>
+  <path class="relation" d="M1070 261 H1015 V261 H970" />
+  <text class="relation-label" x="987" y="247">categorie_id</text>
+  <path class="relation" d="M810 390 V476 H660 V520" />
+  <text class="relation-label" x="820" y="465">product_id</text>
+  <path class="relation" d="M360 623 H500" />
+  <text class="relation-label" x="385" y="610">order_id</text>
+  <path class="relation" d="M360 700 H1030 V621 H1070" />
+  <text class="relation-label" x="760" y="689">order_id</text>
+
+  <g transform="translate(48 145)">
+    <rect class="table" width="282" height="210" rx="5" />
+    <path class="table-heading" d="M5 0 H277 Q282 0 282 5 V42 H0 V5 Q0 0 5 0" />
+    <text class="table-name" x="18" y="27">users</text>
+    <text class="field" x="18" y="70">PK  id_user</text>
+    <text class="field" x="18" y="98">name, email</text>
+    <text class="field" x="18" y="126">password_hash, role</text>
+    <text class="field" x="18" y="154">state_active</text>
+    <text class="field" x="18" y="182">creation_date</text>
+  </g>
+
+  <g transform="translate(1070 145)">
+    <rect class="table" width="282" height="210" rx="5" />
+    <path class="table-heading" d="M5 0 H277 Q282 0 282 5 V42 H0 V5 Q0 0 5 0" />
+    <text class="table-name" x="18" y="27">categories</text>
+    <text class="field" x="18" y="70">PK  id_categorie</text>
+    <text class="field" x="18" y="98">toasting_type</text>
+    <text class="field" x="18" y="126">region_origin</text>
+    <text class="field" x="18" y="154">presentation</text>
+  </g>
+
+  <g transform="translate(650 145)">
+    <rect class="table" width="320" height="275" rx="5" />
+    <path class="table-heading" d="M5 0 H315 Q320 0 320 5 V42 H0 V5 Q0 0 5 0" />
+    <text class="table-name" x="18" y="27">products</text>
+    <text class="field" x="18" y="70">PK  id_product</text>
+    <text class="field" x="18" y="98">FK  categorie_id</text>
+    <text class="field" x="18" y="126">name, description</text>
+    <text class="field" x="18" y="154">price, stock, image</text>
+    <text class="field" x="18" y="182">origin, roast, active</text>
+  </g>
+
+  <g transform="translate(48 520)">
+    <rect class="table" width="312" height="230" rx="5" />
+    <path class="table-heading" d="M5 0 H307 Q312 0 312 5 V42 H0 V5 Q0 0 5 0" />
+    <text class="table-name" x="18" y="27">orders</text>
+    <text class="field" x="18" y="70">PK  id_order</text>
+    <text class="field" x="18" y="98">FK  user_id</text>
+    <text class="field" x="18" y="126">state_order, order_date</text>
+    <text class="field" x="18" y="154">subtotal, total</text>
+  </g>
+
+  <g transform="translate(500 520)">
+    <rect class="table" width="310" height="200" rx="5" />
+    <path class="table-heading" d="M5 0 H305 Q310 0 310 5 V42 H0 V5 Q0 0 5 0" />
+    <text class="table-name" x="18" y="27">order_items</text>
+    <text class="field" x="18" y="70">PK  id_order_item</text>
+    <text class="field" x="18" y="98">FK  order_id, product_id</text>
+    <text class="field" x="18" y="126">quantity</text>
+  </g>
+
+  <g transform="translate(1070 520)">
+    <rect class="table" width="282" height="200" rx="5" />
+    <path class="table-heading" d="M5 0 H277 Q282 0 282 5 V42 H0 V5 Q0 0 5 0" />
+    <text class="table-name" x="18" y="27">payments</text>
+    <text class="field" x="18" y="70">PK  id_payment</text>
+    <text class="field" x="18" y="98">FK  order_id</text>
+    <text class="field" x="18" y="126">transaction_number</text>
+    <text class="field" x="18" y="154">transaction_status, date</text>
+  </g>
+</svg>

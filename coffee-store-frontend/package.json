@@ -1,0 +1,14 @@
+{
+  "name": "coffee-store-frontend",
+  "scripts": {
+    "start": "node js/server.js"
+  },
+
+  "dependencies":
+  {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mercadopago": "^2.12.0"
+  }
+}

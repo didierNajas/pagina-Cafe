@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-brand-title="Catálogo">Catálogo</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/coffee-brand.svg" data-site-logo>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/theme.css">
+    <link rel="stylesheet" href="/components/navBar/navBar.css">
+    <link rel="stylesheet" href="/components/footer/footer.css">
+    <link rel="stylesheet" href="/components/cart/cart.css">
+    <link rel="stylesheet" href="/components/product/productCard.css">
+    <link rel="stylesheet" href="/pages/catalogo/catalogo.css">
+    <script src="https://mercadopago.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="/config/site.config.js"></script>
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+    <div id="carrito-container"></div>
+    
+    <main class="catalog-main">
+        <div class="catalog-header">
+            <h1 class="title">Nuestra Selección de Cafés</h1>
+            <p class="subtitle">Descubre los mejores granos de café de origen seleccionado</p>
+        </div>
+        
+        <section class="grid-container" id="catalogo-container" aria-live="polite" aria-busy="true">
+            <div class="loading-state" id="loading-state">
+                <div class="spinner"></div>
+                <p>Cargando nuestros cafés premium...</p>
+            </div>
+        </section>
+    </main>
+    
+    <div id="footer-container"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/catalogo.js"></script>
+    <script src="/js/cart.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+
+</html>

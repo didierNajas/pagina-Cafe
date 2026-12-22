@@ -1,0 +1,206 @@
+@import url("../../assets/css/paletaColores.css");
+.auth-component {
+    width: 100%;
+}
+
+.card {
+    width: 100%;
+    background: var(--color-primary);
+    border: none;
+}
+
+.header-imagen {
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+    position: relative;
+}
+
+.header-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: sepia(0.1) brightness(0.95); 
+}
+
+.header-imagen::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;
+    background: linear-gradient(to top, rgba(250, 246, 240, 0.2), transparent);
+}
+
+.contenedor-formulario {
+    padding: 35px 40px;
+}
+
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.tab {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: rgba(62, 39, 35, 0.4);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding-bottom: 6px;
+    border-bottom: 2px solid transparent;
+}
+
+.tab:hover {
+    color: var(--brand-primary);
+}
+
+.tab.active {
+    color: var(--brand-primary);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+.campo-wrapper {
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.grupo-input {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgba(62, 39, 35, 0.15);
+    padding-bottom: 8px;
+    transition: all 0.3s ease;
+}
+
+.grupo-input:focus-within {
+    border-bottom-color: var(--brand-accent);
+}
+
+.grupo-input i {
+    margin-right: 15px;
+    color: rgba(62, 39, 35, 0.6);
+    font-size: 1.05rem;
+    width: 20px;
+    text-align: center;
+}
+
+.grupo-input input {
+    background: none;
+    border: none;
+    outline: none;
+    color: var(--brand-primary);
+    width: 100%;
+    font-size: 1rem;
+}
+
+.grupo-input input::placeholder {
+    color: rgba(62, 39, 35, 0.35);
+}
+
+.toggle-pass {
+    cursor: pointer;
+    color: rgba(62, 39, 35, 0.4);
+}
+.toggle-pass:hover { color: var(--brand-primary); }
+
+.olvido-pass {
+    text-align: right;
+    margin-top: -12px;
+    margin-bottom: 30px;
+}
+
+.olvido-pass a {
+    color: rgba(62, 39, 35, 0.5);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.olvido-pass a:hover { color: var(--brand-accent); text-decoration: underline; }
+
+/* Mensajes de error flotantes estéticos */
+.invalid-feedback {
+    display: block;
+    color: #D9383A; /* Rojo elegante con buena visibilidad */
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding-left: 35px;
+    margin-top: 5px;
+    position: absolute;
+    animation: fadeInError 0.25s ease-out forwards;
+}
+
+@keyframes fadeInError {
+    from { opacity: 0; transform: translateY(-3px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.grupo-input:has(input.is-invalid) {
+    border-bottom-color: #D9383A !important;
+}
+
+/* Botón Orgánico Premium */
+.btn-registrarse {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border-radius: 50px;
+    border: 2px solid transparent;
+    background-color: var(--brand-primary);
+    color: #FAF6F0;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(62, 39, 35, 0.15);
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-registrarse:hover {
+    background-color: #A0785C;
+    transform: translateY(-1.5px);
+    box-shadow: 0 8px 20px rgba(169, 132, 103, 0.3);
+}
+
+/* Caja de validación de contraseña minimalista */
+#pswd_info {
+    background: rgba(62, 39, 35, 0.04);
+    border-radius: 14px;
+    padding: 15px 18px;
+    margin-top: 15px;
+    border: 1px solid rgba(62, 39, 35, 0.08);
+    animation: slideDownInfo 0.35s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+
+#pswd_info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+#pswd_info li {
+    font-size: 0.78rem;
+    color: #C0392B;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+
+#pswd_info li.valid {
+    color: #27AE60; /* Verde oliva/cafetalero para aciertos */
+}
+
+@keyframes slideDownInfo {
+    from { opacity: 0; transform: scale(0.97) translateY(-8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}

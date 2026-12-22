@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  --brand-primary: #d4a373;
+  --brand-primary-active: #c87d4b;
+  --brand-secondary: #c87d4b;
+  --brand-secondary-muted: rgba(200, 125, 75, 0.14);
+  --brand-accent: #d4a373;
+  --brand-background: #0d0b0a;
+  --brand-surface: #161311;
+  --brand-text: #f2ebe4;
+  --brand-muted: #b6a99e;
+  --brand-border: rgba(212, 163, 115, 0.16);
+
+  --color-primary: var(--brand-primary);
+  --color-primary-active: var(--brand-primary-active);
+  --color-secondary: var(--brand-secondary);
+  --color-secondary-muted: var(--brand-secondary-muted);
+  --color-accent: var(--brand-accent);
+  --color-background: var(--brand-background);
+  --color-text-default: var(--brand-text);
+  --color-border-default: var(--brand-border);
+  --color-border-active: var(--brand-primary);
+  --color-highlight: var(--brand-secondary-muted);
+
+  --font-family-body: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --font-family-display: "Cormorant Garamond", Georgia, serif;
+  --shadow-soft: 0 24px 70px rgba(0, 0, 0, 0.42);
+  --radius-card: 1.15rem;
+  --espresso: var(--brand-background);
+  --crema-clara: var(--brand-text);
+  --glass-bg: rgba(22, 19, 17, 0.78);
+  --glass-border: var(--brand-border);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 75% -15%, rgba(200, 125, 75, 0.1), transparent 42%),
+    radial-gradient(ellipse at 8% 52%, rgba(212, 163, 115, 0.035), transparent 36%),
+    var(--color-background);
+  color: var(--color-text-default);
+  font-family: var(--font-family-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  background-image: radial-gradient(rgba(242, 235, 228, 0.11) 0.45px, transparent 0.55px);
+  background-size: 4px 4px;
+  content: "";
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-primary);
+  font-family: var(--font-family-display);
+  font-weight: 600;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.price,
+.product-price,
+.prod-total,
+.item-subtotal,
+.subtotal-section strong,
+.impact-metric strong {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.motion-reveal {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition:
+    opacity 700ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--motion-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.motion-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.carrito-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.usuario-icon {
+  width: 26px;
+  height: 26px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .motion-reveal,
+  .motion-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

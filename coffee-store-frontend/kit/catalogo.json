@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "nombre": "Café de origen único - Huila",
+    "descripcion": "Notas de panela, frutas rojas y acidez brillante.",
+    "imagen": "/assets/imgProductos/auroraFloral.png",
+    "precioCOP": 45000,
+    "moneda": "COP",
+    "origen": "Huila, Colombia",
+    "tueste": "MEDIUM",
+    "categoria": {
+      "tipoTueste": "Tostado Medio",
+      "regionOrigen": "Huila",
+      "presentacion": "Grano"
+    },
+    "variantes": [
+      {"sku": "HUI-250", "gramaje": "250 g", "presentacion": "Grano", "stock": 25},
+      {"sku": "HUI-500", "gramaje": "500 g", "presentacion": "Molido", "stock": 15}
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Café lavado de Nariño",
+    "descripcion": "Perfil floral con notas citricas y cuerpo sedoso.",
+    "imagen": "/assets/imgProductos/brisaMarina.png",
+    "precioCOP": 38000,
+    "moneda": "COP",
+    "origen": "Nariño, Colombia",
+    "tueste": "LIGHT",
+    "categoria": {
+      "tipoTueste": "Tostado Claro",
+      "regionOrigen": "Nariño",
+      "presentacion": "Grano"
+    },
+    "variantes": [
+      {"sku": "NAR-250", "gramaje": "250 g", "presentacion": "Grano", "stock": 30},
+      {"sku": "NAR-500", "gramaje": "500 g", "presentacion": "Molido", "stock": 10}
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Café natural de Cauca",
+    "descripcion": "Notas de cacao, panela y frutos maduros.",
+    "imagen": "/assets/imgProductos/esenciaAncestral.png",
+    "precioCOP": 32000,
+    "moneda": "COP",
+    "origen": "Cauca, Colombia",
+    "tueste": "DARK",
+    "categoria": {
+      "tipoTueste": "Tostado Oscuro",
+      "regionOrigen": "Cauca",
+      "presentacion": "Grano"
+    },
+    "variantes": [
+      {"sku": "CAU-250", "gramaje": "250 g", "presentacion": "Grano", "stock": 40},
+      {"sku": "CAU-500", "gramaje": "500 g", "presentacion": "Molido", "stock": 20}
+    ]
+  }
+]

@@ -1,0 +1,174 @@
+
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    overflow-x: hidden;
+    background-color: var(--espresso); 
+}
+
+.hero-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.bg-image-anim {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.65);
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(44, 26, 17, 0.75) 0%, rgba(0, 0, 0, 0.2) 100%);
+    z-index: 1;
+}
+
+ 
+
+/* Layout Principal */
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+@media (max-width: 768px) {
+    .container { flex-direction: column; text-align: center; }
+    .brand-section { padding-right: 0 !important; margin-bottom: 30px; }
+}
+
+
+.brand-section {
+    flex: 1;
+    color: var(--crema-clara);
+    padding-right: 40px;
+}
+
+.brand-section h1 {
+    font-size: 4rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    text-shadow: 2px 4px 8px rgba(244, 242, 242, 0.3);
+    color: aliceblue;
+}
+
+.brand-section p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color:aliceblue;
+    text-shadow: 1px 2px 4px rgba(250, 247, 247, 0.3);
+}
+
+
+.auth-wrapper { 
+    flex: 1; 
+    display: flex; 
+    justify-content: center; 
+}
+
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 440px; 
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25);
+    color: var(--espresso); 
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.hidden { display: none !important; }
+
+body,
+html {
+    background:
+        radial-gradient(ellipse at 18% 70%, rgba(200, 125, 75, 0.12), transparent 42%),
+        var(--brand-background);
+}
+
+.bg-image-anim {
+    opacity: 0.24;
+}
+
+.overlay {
+    background: linear-gradient(135deg, rgba(13, 11, 10, 0.92), rgba(13, 11, 10, 0.56));
+}
+
+.brand-section {
+    color: var(--brand-text);
+}
+
+.brand-section h1,
+.brand-section p {
+    color: var(--brand-text);
+    text-shadow: none;
+}
+
+.glass-card {
+    border-color: var(--color-border-default);
+    color: var(--brand-text);
+    box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.5);
+}
+
+.auth-component .card {
+    border: 0;
+    background: transparent;
+    color: var(--brand-text);
+}
+
+.auth-component .tab,
+.auth-component .tab:hover,
+.auth-component .tab.active {
+    color: var(--brand-text);
+}
+
+.auth-component .tab.active,
+.auth-component .grupo-input:focus-within {
+    border-color: var(--brand-primary);
+}
+
+.auth-component .grupo-input,
+.auth-component .grupo-input input {
+    color: var(--brand-text);
+}
+
+.auth-component .grupo-input input::placeholder {
+    color: rgba(242, 235, 228, 0.42);
+}
+
+.auth-component .btn-registrarse {
+    background: var(--brand-primary);
+    color: #17110d;
+}
+
+.auth-component .btn-registrarse:hover {
+    border-color: var(--brand-primary);
+    background: var(--brand-secondary);
+}

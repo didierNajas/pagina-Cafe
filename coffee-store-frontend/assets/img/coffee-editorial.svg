@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">Ilustración editorial de café de origen</title>
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#201915"/>
+      <stop offset="1" stop-color="#0d0b0a"/>
+    </linearGradient>
+    <linearGradient id="roast" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d4a373"/>
+      <stop offset="1" stop-color="#8f5838"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#paper)"/>
+  <circle cx="950" cy="170" r="220" fill="#d4a373" opacity=".11"/>
+  <path d="M0 620c180-120 325-160 493-110 137 41 235 151 378 144 128-7 196-90 329-110v256H0Z" fill="#201915"/>
+  <path d="M590 800c22-179 109-329 270-449" fill="none" stroke="#71634b" stroke-linecap="round" stroke-width="16"/>
+  <path d="M737 459c-92-64-172-64-244 1 74 68 155 68 244-1Z" fill="#71634b"/>
+  <path d="M813 374c-8-111 40-180 143-207 20 100-28 169-143 207Z" fill="#71634b"/>
+  <path d="M606 580c-100-12-159 24-179 108 91 19 151-17 179-108Z" fill="#71634b"/>
+  <ellipse cx="872" cy="574" rx="105" ry="137" transform="rotate(29 872 574)" fill="url(#roast)"/>
+  <path d="M822 687c35-72 66-151 98-240" fill="none" stroke="#f2ebe4" stroke-linecap="round" stroke-width="9"/>
+  <path d="M510 217h300" stroke="#d4a373" stroke-width="5"/>
+  <text x="510" y="185" fill="#e9d4bd" font-family="Georgia,serif" font-size="29" letter-spacing="8">ORIGEN SELECCIONADO</text>
+</svg>

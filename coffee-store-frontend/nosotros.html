@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce nuestra forma de seleccionar y compartir café de especialidad.">
+  <title data-brand-title="Nosotros">Nosotros</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/coffee-brand.svg" data-site-logo>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/theme.css">
+  <link rel="stylesheet" href="/components/navBar/navBar.css">
+  <link rel="stylesheet" href="/components/footer/footer.css">
+  <link rel="stylesheet" href="/components/cart/cart.css">
+  <link rel="stylesheet" href="/pages/nosotros/acerca_de_nosotros.css">
+  <script src="/config/site.config.js"></script>
+</head>
+<body>
+  <div id="navbar-container"></div>
+  <div id="carrito-container"></div>
+
+  <main>
+    <section class="about-hero">
+      <div class="about-hero-copy">
+        <p class="editorial-kicker">Una mirada al origen</p>
+        <h1>El café no empieza en la taza.</h1>
+        <p>Empieza en un territorio, en una cosecha y en las decisiones que permiten que cada grano conserve su carácter.</p>
+        <a class="about-hero-link" href="/catalogo.html">Conoce nuestra selección <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="about-hero-art">
+        <img src="/assets/img/coffee-editorial.svg" alt="Ilustración de una planta de café y un grano tostado">
+        <span class="about-art-caption">De la finca a tu ritual diario</span>
+      </div>
+    </section>
+
+    <section class="about-values" aria-labelledby="values-title">
+      <div class="about-section-heading">
+        <p class="editorial-kicker">Lo que guía cada elección</p>
+        <h2 id="values-title">Un café elegido<br><em>con intención.</em></h2>
+      </div>
+      <div class="values-grid">
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M8 18.5 24 9l16 9.5v19H8v-19Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M16 37.5V25h16v12.5M19 18h10M24 13v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Origen visible</h3>
+          <p>Contamos de dónde viene cada café para que puedas elegir con curiosidad y confianza.</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M38.5 9.5C23 9.5 12 15 10 26c-1.1 6.1 3.2 11.5 9.4 11.5C30.4 37.5 37.5 26.4 38.5 9.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M12 37c5.1-7.5 11.6-14.7 21.3-22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Respeto por la cosecha</h3>
+          <p>Buscamos perfiles que expresen las cualidades del grano y el trabajo que hay detrás.</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 7.5c-7.7 0-14 6.3-14 14 0 10.1 14 19 14 19s14-8.9 14-19c0-7.7-6.3-14-14-14Z" stroke="currentColor" stroke-width="1.7"/>
+              <circle cx="24" cy="21.5" r="4.5" stroke="currentColor" stroke-width="1.7"/>
+            </svg>
+          </div>
+          <h3>Tueste con criterio</h3>
+          <p>Elegimos puntos de tueste que acompañan el origen, el método y el gusto de cada persona.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-impact" aria-labelledby="impact-title">
+      <div class="impact-copy">
+        <p class="editorial-kicker">La selección actual</p>
+        <h2 id="impact-title">Diversidad que<br><em>se puede contar.</em></h2>
+        <p>Una pequeña lectura de los perfiles y formatos presentes en nuestro catálogo de ejemplo.</p>
+      </div>
+      <div class="impact-metrics" aria-busy="true">
+        <article class="impact-metric">
+          <strong id="impact-origin-count">—</strong>
+          <span>regiones de origen</span>
+        </article>
+        <article class="impact-metric">
+          <strong id="impact-roast-count">—</strong>
+          <span>perfiles de tueste</span>
+        </article>
+        <article class="impact-metric">
+          <strong id="impact-grammage-count">—</strong>
+          <span>formatos de gramaje</span>
+        </article>
+        <p class="impact-data-status" id="impact-data-status" role="status">Cargando datos de la selección…</p>
+      </div>
+    </section>
+
+    <section class="about-cta">
+      <p class="editorial-kicker">Empieza por el origen</p>
+      <h2>Tu próxima taza<br><em>te está esperando.</em></h2>
+      <a class="button-primary" href="/catalogo.html">Ir al catálogo <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/about.js"></script>
+</body>
+</html>

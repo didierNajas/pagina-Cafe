@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Marca de café</title>
+  <rect width="64" height="64" rx="32" fill="#161311"/>
+  <path d="M43.9 16.7c-8.8-3.1-20.7 2.4-26.2 12.1-4.1 7.3-2.7 14.8 3.2 17.6 6.2 2.9 15.1-.6 21.1-8.2 6.9-8.6 7.7-18.7 1.9-21.5Z" fill="#d4a373"/>
+  <path d="M20.2 44.8c7.5-6.1 14.9-14.4 22.7-25.4" fill="none" stroke="#f2ebe4" stroke-linecap="round" stroke-width="2.8"/>
+</svg>

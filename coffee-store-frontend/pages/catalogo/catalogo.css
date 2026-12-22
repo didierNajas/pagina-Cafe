@@ -1,0 +1,104 @@
+.catalog-main {
+  min-height: 70vh;
+  padding: clamp(3rem, 8vw, 6.5rem) clamp(1rem, 5vw, 4rem) 5rem;
+  background:
+    radial-gradient(ellipse at 86% 0, rgba(200, 125, 75, 0.1), transparent 35%),
+    var(--color-background);
+}
+
+.catalog-header {
+  max-width: 56rem;
+  margin: 0 auto clamp(2.5rem, 6vw, 4.5rem);
+  text-align: center;
+}
+
+.catalog-header::before {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: var(--color-secondary);
+  content: "COSECHA · ORIGEN · TUESTE";
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.catalog-header .title {
+  margin: 0 0 0.7rem;
+  color: var(--color-primary);
+  font-family: var(--font-family-display);
+  font-size: clamp(2.7rem, 7vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.catalog-header .subtitle {
+  max-width: 36rem;
+  margin: 0 auto;
+  color: var(--brand-muted);
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  line-height: 1.7;
+}
+
+.catalog-header .title {
+  color: var(--brand-text);
+}
+
+.catalog-main {
+  background:
+    radial-gradient(ellipse at 86% 0, rgba(200, 125, 75, 0.11), transparent 35%),
+    var(--color-background);
+}
+
+.catalog-header .subtitle,
+.loading-state {
+  color: var(--brand-muted);
+}
+
+.spinner {
+  border-color: var(--color-border-default);
+  border-top-color: var(--brand-primary);
+}
+
+.grid-container {
+  display: grid;
+  max-width: 78rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: clamp(1rem, 2.4vw, 1.8rem);
+  margin: 0 auto;
+}
+
+.loading-state {
+  grid-column: 1 / -1;
+  display: flex;
+  min-height: 15rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-muted);
+}
+
+.spinner {
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 1rem;
+  border: 2px solid var(--color-border-default);
+  border-top-color: var(--color-secondary);
+  border-radius: 50%;
+  animation: catalog-spin 700ms linear infinite;
+}
+
+.loading-state p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+@keyframes catalog-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 640px) {
+  .catalog-main {
+    padding-top: 2.5rem;
+  }
+}

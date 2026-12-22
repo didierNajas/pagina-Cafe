@@ -1,0 +1,230 @@
+.card {
+  position: relative;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-card);
+  background: var(--brand-surface);
+  box-shadow: 0 0.6rem 1.8rem rgba(29, 33, 29, 0.05);
+  transition: transform 360ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: var(--shadow-soft);
+}
+
+.image-placeholder {
+  display: grid;
+  min-height: 15rem;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 75% 15%, rgba(200, 125, 75, 0.15), transparent 35%),
+    #eee8dc;
+}
+
+.card .product-image,
+.card img {
+  width: 100%;
+  height: 15rem;
+  object-fit: contain;
+  transition: transform 240ms ease;
+}
+
+.card:hover img {
+  transform: scale(1.035);
+}
+
+.card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.2rem;
+}
+
+.card-content h3,
+.product-name {
+  margin: 0 0 0.25rem;
+  color: var(--color-primary);
+  font-family: var(--font-family-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.finca,
+.product-origin {
+  margin: 0 0 0.7rem;
+  color: var(--color-accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.stars {
+  margin-bottom: 0.55rem;
+  color: var(--color-secondary);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.description,
+.product-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 0 1rem;
+  color: var(--brand-muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-border-default);
+}
+
+.price,
+.product-price {
+  margin: 0;
+  color: var(--color-primary);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.btn-cart {
+  display: grid;
+  width: 2.7rem;
+  height: 2.7rem;
+  flex: 0 0 2.7rem;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.btn-cart:hover {
+  transform: translateY(-2px);
+  background: var(--color-secondary);
+}
+
+.btn-cart:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .image-placeholder {
+    min-height: 12rem;
+  }
+
+  .card .product-image,
+  .card img {
+    height: 12rem;
+  }
+
+  .card-content {
+    padding: 1rem;
+  }
+}
+
+.card {
+  border-color: var(--color-border-default);
+  background: linear-gradient(155deg, rgba(28, 24, 21, 0.98), #161311 70%);
+  box-shadow: 0 1.2rem 3rem rgba(0, 0, 0, 0.22);
+}
+
+.card::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border: 1px solid rgba(212, 163, 115, 0.34);
+  border-radius: inherit;
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.985);
+  transition: opacity 450ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card:hover {
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.38);
+}
+
+.card:hover::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.image-placeholder {
+  background:
+    radial-gradient(circle at 72% 18%, rgba(212, 163, 115, 0.16), transparent 34%),
+    linear-gradient(145deg, #201915, #100e0d);
+}
+
+.card .product-image,
+.card img {
+  transition: transform 800ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card:hover img {
+  transform: scale(1.04);
+}
+
+.card-content h3,
+.product-name,
+.price,
+.product-price {
+  color: var(--brand-text);
+}
+
+.finca,
+.product-origin {
+  color: var(--brand-primary);
+}
+
+.description,
+.product-description {
+  color: var(--brand-muted);
+}
+
+.card-footer {
+  border-color: var(--color-border-default);
+}
+
+.btn-cart {
+  background: var(--brand-primary);
+  color: #17110d;
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+
+.btn-cart:hover {
+  background: var(--brand-secondary);
+  color: #17110d;
+  transform: translateY(-2px);
+}
+
+.btn-cart:active {
+  transform: scale(0.92);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card::after,
+  .card .product-image,
+  .btn-cart {
+    transition: none;
+  }
+}

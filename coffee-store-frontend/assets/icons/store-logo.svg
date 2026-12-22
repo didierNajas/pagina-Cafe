@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Store</title>
+  <path fill="#fff" d="M12 25h40v29H12z"/>
+  <path fill="#334155" d="M8 23 14 9h36l6 14v5H8zm8-9-3 7h38l-3-7z"/>
+  <path fill="#64748b" d="M19 33h11v21H19zm17 0h12v10H36z"/>
+</svg>
